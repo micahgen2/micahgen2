@@ -5,6 +5,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Distro-hopping+since+forever;Kernel+contributor+(audio%2C+bluetooth%2C+battery);Building+a+Rec+Room+backend+from+scratch;Currently+losing+to+anti-cheat+on+Linux" alt="Typing SVG" />
 </p>
 
+<p align="center">
+  <a href="https://micahgen2.github.io">🌐 micahgen2.github.io</a>
+</p>
+
 ---
 
 ### 🎮 The Lore
@@ -40,6 +44,9 @@ The projects that taught me C# by making me read `/proc` and `/sys` like ancient
   <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white"/>
   <img src="https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 </p>
 
 ---
