@@ -2,11 +2,11 @@
 <h3 align="center">I upstream kernel patches like they're side quests, and I've never once finished them efficiently.</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Distro-hopping+since+forever;Kernel+contributor+(audio%2C+bluetooth%2C+battery);Building+a+Rec+Room+backend+from+scratch;Currently+losing+to+anti-cheat+on+Linux" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Distro-hopping+since+forever;Kernel+contributor+(audio%2C+bluetooth%2C+battery);Building+a+Rec+Room+backend+from+scratch;Self-hosting+everything%2C+rebuilt+it+pink;curl+my+website%2C+trust+me" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://micahgen2.github.io">🌐 micahgen2.github.io</a>
+  <a href="https://micahgen2.com">🌐 micahgen2.com</a> · <a href="https://micahgen2.com/blog">📝 blog</a> · <a href="https://git.micahgen2.com">🗂️ git</a> · <a href="https://bsky.app/profile/micahgen2.com">🦋 @micahgen2.com</a>
 </p>
 
 ---
@@ -17,8 +17,9 @@ I'm a student who accidentally became the unpaid IT department at school (someon
 
 - 🐧 **Linux tinkerer** — distro history reads like a Souls-like run: Ubuntu → Mint → Arch → Gentoo (died to the final boss: GRUB) → back to Windows in defeat, now on **CachyOS**
 - 🔧 Upstreamed patches to **mainline Linux** for audio/Bluetooth/battery quirks on my HP ProBook — yes, actual accepted commits, no I did not sleep well that week
-- 🖥️ Self-host basically everything
-- 🎯 Anti-cheat kernel drivers are the final boss standing between me and full-time Linux gaming, and currently they're winning
+- 🖥️ Self-host basically everything — [Forgejo](https://git.micahgen2.com) mirroring all my GitHub repos, [copyparty](https://files.micahgen2.com) for files, a test Bluesky PDS, all through a Cloudflare Tunnel from my laptop
+- 🌸 Currently in my pink era: restyled my whole site qwq.sh-style, added a [blog](https://micahgen2.com/blog) that's just static HTML files, and yes, `curl https://micahgen2.com` does something funny
+- 🎯 Anti-cheat kernel drivers were the final boss standing between me and full-time Linux gaming — then Fortnite launched on Linux through Proton in Dec 2026 and the boss fight got interesting
 
 ---
 
@@ -29,6 +30,9 @@ A from-scratch ASP.NET Core server replacing Photon's networking, built off reve
 
 **📊 SystemPulse**
 A C#/.NET + SignalR system monitor, now with Linux support, because Task Manager is for casuals.
+
+**🌸 The Pink Stack**
+Nuked my whole self-hosted setup in a CachyOS reinstall and only rebuilt what I actually wanted, riced pink to match [my site](https://micahgen2.com). Wrote about it [on the blog](https://micahgen2.com/blog/nuked-everything-rebuilt-pink).
 
 **🏗️ ProbookStats / WinStats**
 The projects that taught me C# by making me read `/proc` and `/sys` like ancient scrolls, then port the whole thing to Win32 P/Invoke for fun. No regrets. Some regrets.
@@ -53,7 +57,7 @@ The projects that taught me C# by making me read `/proc` and `/sys` like ancient
 
 ### 🕹️ Loadout
 
-Steam Deck + Nintendo Switch, currently on a Portal kick (thanks to sound life advice) and refreshing r/HalfLife3 like it's a raid drop timer.
+Nintendo Switch + a CachyOS laptop that runs basically my whole internet presence, currently on a Portal kick (thanks to sound life advice) and refreshing r/HalfLife3 like it's a raid drop timer.
 
 ---
 
@@ -68,4 +72,4 @@ Steam Deck + Nintendo Switch, currently on a Portal kick (thanks to sound life a
 
 ---
 
-<p align="center"><i>Currently grinding: getting anti-cheat to stop treating Proton like a hacker. Wish me luck.</i></p>
+<p align="center"><i>Currently grinding: self-hosting everything, blogging about it, and keeping the laptop awake. Wish me luck.</i></p>
